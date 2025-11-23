@@ -1,0 +1,5 @@
+{
+  "name": "Team Tracker",
+  "description": "A leaderboard and tracking system for team fitness challenges, monitoring distance and elevation gain.",
+  "requestFramePermissions": []
+}
